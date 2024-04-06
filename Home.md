@@ -1,9 +1,9 @@
-<img width="300" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/eebcfd9c-f92d-4003-b7d5-cfaa87947895">
+<img width="300" src="https://github.com/sp3-team5/team5-commerce/assets/150772344/fa6796c2-c067-481e-a4c5-938e114a15da">
 
 
 ## 개발 기간
-> 2024.03.07 ~ 2024.03.25
+> 2024.04.08 ~ 2024.05.21
 
 ## 배포 주소
 
-### <a href="https://party-time-job-deploy.vercel.app/" target="_blank" rel="noopener noreferrer">Party-Time-Job</a>
+### <a href="https://www.naver.com/" target="_blank" rel="noopener noreferrer">TEST</a>
