@@ -6,7 +6,7 @@
    * #### 📆 [R&R 분배 및 일정 수립](https://github.com/sp3-team5/team5-commerce/wiki/R&R-분배-및-일정-수립)
 
 * ## 개발 문서
-   * #### 🔡 [코드 컨벤션](https://github.com/sp3-team5/team5-commerce/wiki/코드-컨벤션)
+   * #### 🔡 [컨벤션](https://github.com/sp3-team5/team5-commerce/wiki/컨벤션)
    * #### 🕸 [Git 전략](https://github.com/sp3-team5/team5-commerce/wiki/Git-전략)
    * #### 🛠️ [규칙](https://github.com/sp3-team5/team5-commerce/wiki/규칙)
 
