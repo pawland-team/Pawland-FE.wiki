@@ -8,7 +8,6 @@
 * ## 개발 문서
    * #### 🔡 [컨벤션 및 규칙](https://github.com/sp3-team5/team5-commerce/wiki/컨벤션-및-규칙)
    * #### 🕸 [Git 전략](https://github.com/sp3-team5/team5-commerce/wiki/Git-전략)
-   * #### 🛠️ [규칙](https://github.com/sp3-team5/team5-commerce/wiki/규칙)
 
 
 
