@@ -5,7 +5,7 @@
 
 ## 프로젝트 개요
 ### <a href="https://www.pawland.store/" target="_blank" rel="noopener noreferrer">서비스 바로가기</a>
-#### 반려동물 오픈마켓 스토어입니다
+#### 반려동물 오픈마켓입니다
 
 
 
