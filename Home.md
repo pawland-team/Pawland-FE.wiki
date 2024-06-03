@@ -1,4 +1,7 @@
-<img width="300" src="https://github.com/sp3-team5/team5-commerce/assets/150772344/fa6796c2-c067-481e-a4c5-938e114a15da">
+<div align="center">
+<img width=600" src="https://github.com/pawland-team/Pawland-FE/assets/123563774/c9209f1c-f079-45bc-8d35-4397a32b2a82" alt="logo"/>
+</div>
+</br>
 
 ## 프로젝트 개요
 ### <a href="https://www.pawland.store/" target="_blank" rel="noopener noreferrer">서비스 바로가기</a>
